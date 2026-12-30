@@ -1,0 +1,12 @@
+name: A creature looks or behaves oddly
+description: Wrong model, animation, size, cry, moves or habitat
+labels: [creature]
+body:
+  - type: input
+    id: name
+    attributes: {label: Creature, placeholder: Forgiasso}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: "What is wrong?", description: A screenshot helps a lot}
+    validations: {required: true}
