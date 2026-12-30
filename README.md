@@ -4,7 +4,7 @@
 
 3,100 original creatures for [Cobblemon](https://www.curseforge.com/minecraft/mc-mods/cobblemon): 1,000 families with two evolutions each, and 100 legendaries. Every one has its own model, animations, cry, moves, Pokédex entry and shiny version.
 
-**[Download it on CurseForge](https://www.curseforge.com/minecraft/mc-mods/coremon-creatures)**
+**[Download it on CurseForge](https://www.curseforge.com/minecraft/mc-mods/coremon-creatures)** or from the [releases page](https://github.com/KerrhinDev/coremon-creatures/releases).
 
 This repository holds the changelog, the license and the issue tracker. It does not contain the source files or the assets.
 
