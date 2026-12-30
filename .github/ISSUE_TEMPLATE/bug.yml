@@ -8,7 +8,7 @@ body:
     validations: {required: true}
   - type: input
     id: versions
-    attributes: {label: Versions, description: "Coremon Creatures, Cobblemon and Fabric Loader", placeholder: "1.0.2 / 1.8.4 / 0.17.2"}
+    attributes: {label: Versions, description: "Coremon Creatures, Cobblemon, and Fabric or NeoForge", placeholder: "1.0.3 / 1.8.4 / NeoForge 21.1.197"}
     validations: {required: true}
   - type: textarea
     id: log

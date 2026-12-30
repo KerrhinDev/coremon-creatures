@@ -11,9 +11,10 @@ This repository holds the changelog, the license and the issue tracker. It does 
 ## Requirements
 
 - Minecraft 1.21.1
-- Fabric Loader 0.17.2 or newer
-- Fabric API
+- Fabric (with Fabric API) or NeoForge
 - Cobblemon 1.8 or newer
+
+The same file works on both.
 
 On a server, the mod must be installed on both the server and every player's game.
 

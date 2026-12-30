@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- The same file now works on Fabric and NeoForge
+
 ## 1.0.2
 
 First public release.
